@@ -1,0 +1,4 @@
+Bus_ID,Type,P_load,Q_load,P_gen,Q_gen,V_init
+1,Slack,0,0,0,0,1.0
+2,PQ,400,250,0,0,1.0
+3,PV,0,0,200,0,1.04

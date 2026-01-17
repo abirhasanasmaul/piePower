@@ -1,0 +1,9 @@
+--- piePower Load Flow Results ---
+STATUS: Converged Successfully
+
+ Bus  Type    V_mag   V_angle    P_net_MW  Q_net_MVAR
+   1 Slack 1.000000  0.000000  223.024826 -106.538896
+   2    PQ 0.950722 -3.560555 -399.999998 -249.999999
+   3    PV 1.040000 -1.714714  200.000000  405.119954
+
+--- End of Report ---
